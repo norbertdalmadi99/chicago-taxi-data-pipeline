@@ -72,6 +72,13 @@ src/
 
 Python, pandas, AWS Lambda, S3, Glue, Athena, SNS
 
+## Visualizations created with Matplotlib
+<img src="chart_pictures/taxi_trip_count_based_on_day_of_the_week.png" alt="Taxi trip count based on day of the week" width="500">
+<img src="chart_pictures/payment_type_formation.png" alt="Payment type formation" width="500">
+<img src="chart_pictures/daily_income_of_the_top_5_taxi_companies.png" alt="Daily income of the top 5 taxi companies, October 2026" width="500">
+<img src="chart_pictures/top_15_pickup_community_area.png" alt="Top 15 Pickup Community Area" width="500">
+<img src="chart_pictures/avg_taxi_trips_per_hour.png" alt="Average taxi trips per hour" width="500">
+
 ## Versions
 
 - **v1.0**: working end-to-end pipeline
